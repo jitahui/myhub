@@ -1091,3 +1091,33 @@ $ git config --global user.email test@runoob.com
 
 #  IEDA中使用GIT
 ## 
+Git 安装及配置
+既然要使用 Git，那么首当其冲的当然是需要安装 Git 了，具体安装过程就不说了，就直接下一步下一步的事儿。
+
+接下来就来说说，当我们安装好 Git 后的事。安装好 Git 之后，打开 IDEA 的设置界面，依次进入 File -> Settings -> Version Control -> Git（也可以通过快捷键 Ctrl + Alt + S 进入设置），然后将 Path to Git executable 设置为你安装的 Git 所在路径即可，比如我的是 D:\Program Files\Git\bin\git.exe。
+
+
+设置完成之后，点击右方的 Test，如果 Git 安装成功且路径正确，就会弹出如下的提示信息，说明我们的配置也就成功了。
+
+
+‘
+
+Github 设置
+同样的，我们可以发现 Version Control 中还有一个 Github 选项卡，这里我们可以使用自己的 Github 账号进行登录，即 Log In via Github，然后就可以直接将我们 Github 上的代码拉取下来了。
+
+
+登陆成功后，则会出现我们 Github 账号的相关信息，如下图。
+
+
+拉取远程 Git 仓库代码
+这里平时可能更多的是将公司的 Git 库中的代码拉取到本地进行协同开发，不过这里没法演示，所以就用 IDEA 从 Github 拉取代码为例，来演示如何从远程 Git 仓库拉取代码。
+
+这里主要有两种方式，第一种是事先通过 Git 工具将代码拉取到本地，然后再通过 IDEA 进行打开；而另一种则是通过 IDEA 直接将代码拉取下来，下面分别演示下这两种操作。
+
+先拉取，再打开
+首先找到我们要 Github 仓库，然后复制 Github 仓库路径。
+
+
+然后打开终端，使用如下命令克隆到本地。
+
+## 生成token
